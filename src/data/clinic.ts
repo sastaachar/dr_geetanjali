@@ -117,7 +117,7 @@ export const services = [
     href: "/treatments/dental-implants/",
   },
   {
-    title: "Root canal treatment",
+    title: "Painless root canal",
     desc: "Modern rotary RCT that saves your natural tooth, usually completed comfortably in one or two visits.",
     href: "/treatments/root-canal-treatment/",
   },

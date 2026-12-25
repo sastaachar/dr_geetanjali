@@ -29,8 +29,8 @@ export const treatments: Treatment[] = [
     name: "Root canal treatment",
     title: "Root Canal Treatment in Wanowrie, Pune | Dr. Geetanjali’s Dental Care",
     metaDescription:
-      "Root canal treatment in Wanowrie (Wanwadi), Pune, usually in one or two visits. Rotary RCT under local anaesthesia by Dr. Geetanjali Shinde. Open all 7 days. Call 093731 43403.",
-    short: "Rotary RCT under local anaesthesia that saves your natural tooth, usually done in one or two visits.",
+      "Painless root canal treatment in Wanowrie (Wanwadi), Pune, usually in one or two visits. Rotary RCT under local anaesthesia by Dr. Geetanjali Shinde. Open all 7 days. Call 093731 43403.",
+    short: "Painless rotary RCT that saves your natural tooth, usually done in one or two visits.",
     eyebrow: "Save your natural tooth",
     h1: "Root canal treatment in Wanowrie, Pune",
     intro: [
