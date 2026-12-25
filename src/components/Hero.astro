@@ -1,38 +1,24 @@
 ---
 import { Image } from "astro:assets";
 import { clinic } from "../data/clinic";
-import smile1 from "../assets/hero-smile.jpg";
-import smile3 from "../assets/hero-smile-3.jpg";
-
-const heroImages = [
-  { src: smile1, alt: "A patient smiling while the dentist matches her tooth shade" },
-  { src: smile3, alt: "A patient during a gentle dental check-up" },
-];
+import smile from "../assets/hero-smile.jpg";
 ---
 
 <div class="wrap hero">
   <div class="hero-inner">
     <h1 class="hero-title">Gentle, precise dentistry in Wanowrie (Wanwadi), Pune, for <em>every smile</em> in the family.</h1>
     <div class="hero-visual">
-      {heroImages.map((img, i) => (
-        <Image
-          class="hero-photo"
-          src={img.src}
-          alt={img.alt}
-          width={880}
-          loading="eager"
-          data-hero-img
-          hidden={i !== 0}
-        />
-      ))}
+      <Image
+        class="hero-photo"
+        src={smile}
+        alt="A patient smiling while the dentist matches his tooth shade"
+        width={880}
+        widths={[320, 480, 640, 880]}
+        sizes="(max-width: 800px) 336px, 416px"
+        loading="eager"
+        fetchpriority="high"
+      />
     </div>
-    <script is:inline>
-      (function () {
-        var imgs = document.querySelectorAll("[data-hero-img]");
-        var pick = Math.floor(Math.random() * imgs.length);
-        imgs.forEach(function (img, i) { img.hidden = i !== pick; });
-      })();
-    </script>
     <div class="hero-copy">
       <p class="lede">
         Implants, painless root canals and family dentistry by {clinic.doctor.name}, BDS.

@@ -12,6 +12,10 @@ export const clinic = {
     name: "Dr. Geetanjali Shinde",
     role: "Dental Surgeon & Implantologist",
     qualification: "BDS, Nair Hospital Dental College, Mumbai",
+    profiles: [
+      "https://www.linkedin.com/in/dr-geetanjali-shinde-26618b233/",
+      "https://www.practo.com/pune/doctor/dr-geetanjali-shinde-dentist",
+    ],
   },
   phoneDisplay: "093731 43403",
   phoneE164: "+919373143403",
@@ -93,7 +97,7 @@ export const faqs = [
   },
   {
     q: "Is root canal treatment painful?",
-    a: "No. We use modern rotary endodontics with effective local anaesthesia, so root canal treatment is painless for almost all patients and usually finished in one or two visits.",
+    a: "The tooth is numbed with local anaesthesia first, so most patients feel little or no pain. We use rotary instruments, and treatment is usually finished in one or two visits.",
   },
   {
     q: "Do you treat children?",
@@ -130,6 +134,7 @@ export const services = [
   {
     title: "Braces & alignment",
     desc: "Orthodontic correction for crowded or misaligned teeth, for teens and adults.",
+    href: "/treatments/braces/",
   },
   {
     title: "Kids’ dentistry",

@@ -5,53 +5,53 @@ pubDate: 2026-09-08
 treatments: ["teeth-cleaning", "root-canal-treatment"]
 ---
 
-That sharp jolt when cold water hits a tooth is one of the most common complaints we hear. Most of the time it is ordinary sensitivity and it is fixable. Sometimes it is the early warning of something that needs treating. The difference is easy to tell once you know what to listen for.
+That sharp jolt when cold water hits a tooth is a common complaint. Often it is ordinary sensitivity and it is fixable. Sometimes it is an early warning of a problem needing treatment. You can tell the difference once you know what to look for.
 
-## What sensitivity actually is
+## What sensitivity is
 
-Under your enamel is a layer called dentine, and dentine is not solid. It is threaded with microscopic tubes that lead to the nerve. While enamel and gum cover it, nothing gets through. When dentine is exposed, cold, heat and sweetness travel down those tubes and the nerve reports it as a jolt.
+Under your enamel lies dentine. Dentine is not solid. It contains microscopic tubes leading to the nerve. Enamel and gums protect it. When dentine is exposed, cold, heat and sweetness travel down these tubes. The nerve reports this as a jolt.
 
-So sensitivity is not a disease in itself. It is a sign that dentine has been uncovered somewhere.
+Sensitivity is not a disease. It is a sign that dentine is uncovered.
 
-## The usual reasons dentine gets exposed
+## Common causes of exposed dentine
 
-**Brushing too hard, with the wrong brush.** This is the most common cause by a distance, and the most misunderstood. Scrubbing sideways with a hard brush wears a notch into the tooth right at the gumline and pushes the gum back at the same time. Plaque comes off with a soft brush and gentle circles. It never needed force.
+**Brushing too hard with the wrong brush.** This is the most common cause. Scrubbing sideways with a hard brush wears a notch at the gumline. It also pushes the gum back. Plaque comes off easily with a soft brush and gentle circles. Force is unnecessary.
 
-**Receding gums.** The root surface has no enamel on it at all, so any root that becomes exposed is sensitive by default. Gum disease, hard brushing and simple ageing all cause recession.
+**Receding gums.** The root surface has no enamel. Any exposed root is sensitive. Gum disease, hard brushing and ageing cause recession.
 
-**Grinding and clenching.** Often done in your sleep, this wears through enamel over the years and flexes the tooth at the neck. If you wake with a tight jaw or your partner mentions the noise, this is likely part of it.
+**Grinding and clenching.** You may do this in your sleep. It wears enamel over years and flexes the tooth neck. If you wake with a tight jaw, or your partner hears you grinding, this may be the cause.
 
-**Acid.** Citrus, fizzy drinks, vinegar-heavy food and frequent sipping through the day dissolve enamel. Acid reflux does the same thing from the inside, and often hits the back teeth.
+**Acid.** Citrus, fizzy drinks, vinegar-heavy food and frequent sipping dissolve enamel. Acid reflux does the same, often on the back teeth.
 
-**Recent dental work or whitening.** Sensitivity after a filling, a cleaning or a whitening session is normal and settles within days or a couple of weeks. We covered this in [whether whitening damages teeth](/blog/does-teeth-whitening-damage-teeth/).
+**Recent dental work or whitening.** Sensitivity after a filling, cleaning or whitening is normal. It settles within days or a couple of weeks. We discussed this in [whether whitening damages teeth](/blog/does-teeth-whitening-damage-teeth/).
 
-## The signs that it is not just sensitivity
+## Signs it is not just sensitivity
 
-This is the part worth remembering. Ordinary sensitivity is **sharp, immediate and brief**. The pain arrives with the cold and it leaves within a second or two of the cold going away.
+Ordinary sensitivity is **sharp, immediate and brief**. The pain arrives with the cold and leaves within a second or two.
 
-Get the tooth looked at if instead:
+Seek care if:
 
 - The pain **lingers** for thirty seconds or more after the cold is gone
-- It starts **on its own**, with nothing touching it
-- It wakes you at night, or is worse when you lie down
-- **Heat** sets it off, and cold water actually relieves it
-- It is one specific tooth rather than a general area
+- It starts **on its own**, without a trigger
+- It wakes you at night or worsens when lying down
+- **Heat** triggers it, while cold water relieves it
+- It affects one specific tooth rather than a general area
 - The tooth hurts when you **bite** on it
 
-Lingering pain, spontaneous pain and pain that heat triggers all suggest the nerve inside the tooth is inflamed or dying rather than merely exposed. That is a cavity reaching the nerve, a crack, or a tooth that needs a root canal, and none of those improve on their own. If it has reached the stage of keeping you awake, our [toothache first aid guide](/blog/toothache-first-aid/) covers the night before your appointment.
+Lingering, spontaneous or heat-triggered pain suggests the nerve is inflamed or dying. This may be a cavity reaching the nerve, a crack or a need for a root canal. These do not improve on their own. If pain keeps you awake, our [toothache first aid guide](/blog/toothache-first-aid/) helps for the night before your appointment.
 
-## What actually helps ordinary sensitivity
+## What helps ordinary sensitivity
 
-**Use a desensitising toothpaste properly.** Most people use it wrong. Do not rinse it away. Brush with it, spit, and leave the residue on the teeth. Better still, rub a smear onto the sensitive spot with a fingertip at bedtime and leave it overnight. Give it two to four weeks before judging whether it works.
+**Use desensitising toothpaste correctly.** Most people use it wrong. Do not rinse it away. Brush with it, spit and leave the residue. For better results, rub a smear onto the sensitive spot with a fingertip at bedtime. Leave it overnight. Give it two to four weeks to work.
 
-**Change how you brush, not how hard.** Soft bristles, small circles, no scrubbing. If you press hard enough to splay the bristles, you are pressing far too hard.
+**Change your brushing technique.** Use soft bristles and small circles. Do not scrub. If bristles splay, you are pressing too hard.
 
-**Wait thirty minutes after anything acidic** before brushing. Enamel is temporarily softened right after acid, and brushing immediately scrubs it away.
+**Wait thirty minutes after acidic intake** before brushing. Enamel softens temporarily after acid. Brushing straight away can wear it down.
 
-**Deal with the grinding.** A night guard protects the teeth from a habit you cannot consciously stop.
+**Manage grinding.** A night guard protects teeth from this unconscious habit.
 
 ## When to come in
 
-If sensitivity has lasted more than a few weeks despite a desensitising toothpaste, or if any of the warning signs above apply, book an examination. The cause is usually visible: a worn notch, an area of recession, a cracked filling or a cavity. Treatment depends entirely on which one it is, and guessing is what turns a small fix into a root canal.
+Book an examination if sensitivity lasts more than a few weeks despite desensitising toothpaste, or if any warning signs apply. The cause is usually visible: a worn notch, recession, a cracked filling or a cavity. Treatment depends on the cause. Guessing can turn a small fix into a root canal.
 
-We see sensitivity cases most days at the clinic in Wanowrie (Wanwadi), seven days a week. [Read about our check-ups and cleaning](/treatments/teeth-cleaning/), or call 093731 43403.
+We see sensitivity cases most days at our clinic in Wanowrie (Wanwadi), seven days a week. [Read about our check-ups and cleaning](/treatments/teeth-cleaning/), or call 093731 43403.

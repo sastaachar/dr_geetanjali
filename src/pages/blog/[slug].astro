@@ -29,10 +29,13 @@ const articleSchema = {
   description: post.data.description,
   datePublished: post.data.pubDate.toISOString(),
   url: pageUrl,
+  mainEntityOfPage: pageUrl,
+  image: new URL("og-image.jpg", Astro.site).href,
   author: {
     "@type": "Person",
+    "@id": siteRoot + "#dr-geetanjali-shinde",
     name: clinic.doctor.name,
-    jobTitle: clinic.doctor.role,
+    url: siteRoot + "dr-geetanjali-shinde/",
   },
   publisher: { "@id": siteRoot + "#clinic" },
 };
@@ -65,7 +68,7 @@ const dateFmt = new Intl.DateTimeFormat("en-IN", { day: "numeric", month: "long"
         <header class="post-head">
           <h1>{post.data.title}</h1>
           <p class="byline">
-            By {clinic.doctor.name}, {clinic.doctor.role} ·
+            By <a href="/dr-geetanjali-shinde/">{clinic.doctor.name}</a>, {clinic.doctor.role} ·{" "}
             <time datetime={post.data.pubDate.toISOString()}>{dateFmt.format(post.data.pubDate)}</time>
           </p>
         </header>

@@ -5,33 +5,33 @@ pubDate: 2026-07-26
 treatments: ["dental-implants", "teeth-cleaning"]
 ---
 
-The honest answer: with good placement and good care, a dental implant routinely lasts **15–25 years, and very often a lifetime**. Long-term studies consistently show success rates above 90–95% at the 10-year mark. But averages hide the interesting part: *what makes the difference between an implant that lasts five years and one that lasts fifty.*
+With good placement and care, a dental implant typically lasts **15–25 years, and often a lifetime**. Long-term studies show success rates above 90–95% at 10 years. How long yours lasts depends on a few things, and some of them are in your control.
 
 ## The implant vs. the crown
 
 An implant has two parts with different lifespans:
 
-- **The implant itself.** The titanium post fused with your jawbone. This is the part that can last a lifetime. Once bone has grown onto it (osseointegration), it's remarkably stable.
-- **The crown on top.** Like any tooth crown, it experiences years of chewing. Crowns typically serve 10–15 years before wear or chipping calls for a replacement. Replacing a crown is straightforward and doesn't disturb the implant below.
+- **The implant itself.** The titanium post fused to your jawbone. This part can last a lifetime. Once bone grows onto it (osseointegration), it is very stable.
+- **The crown on top.** Like any tooth crown, it endures chewing. Crowns usually last 10–15 years before wear or chipping requires replacement. Replacing a crown is simple and does not disturb the implant below.
 
 So "my implant needed work after 12 years" usually means a new crown, not a new implant.
 
-## What actually makes implants fail
+## What causes implants to fail
 
-**Gum disease around the implant.** The number one long-term threat. Plaque doesn't care that the tooth is titanium. Untreated, it inflames the gum and then the bone holding the implant (*peri-implantitis*). This is why implant patients need the same cleaning discipline as everyone else, arguably more.
+**Gum disease around the implant.** This is the main long-term threat. Plaque builds up on an implant just as it does on natural teeth. If untreated, it inflames the gum and the bone holding the implant (*peri-implantitis*). Implant patients need the same cleaning discipline as everyone else, arguably more.
 
-**Smoking.** It impairs the blood supply the healing bone depends on, and doubles down on gum disease risk. Smokers' implants fail measurably more often.
+**Smoking.** It reduces blood supply to healing bone and worsens gum disease risk. Smokers experience implant failure more often.
 
-**Uncontrolled diabetes.** Well-controlled diabetes is compatible with implants; uncontrolled blood sugar impairs healing.
+**Uncontrolled diabetes.** Well-controlled diabetes is compatible with implants. Uncontrolled blood sugar impairs healing.
 
-**Poor planning.** An implant placed without proper assessment of bone volume and bite forces struggles from day one. This part you can't control after the fact, which is why choosing where you get the implant matters more than any aftercare tip.
+**Poor planning.** An implant placed without proper assessment of bone volume and bite forces struggles from day one. You cannot fix this after the fact. This is why choosing where you get the implant matters more than aftercare tips.
 
 ## What you control
 
-The maintenance routine is unglamorous and effective: brush twice daily, clean between teeth, and keep six-monthly [professional cleaning visits](/treatments/teeth-cleaning/) where we also check the gum around the implant. That's it. No special gadgets required.
+The maintenance routine is simple and effective: brush twice daily, clean between teeth, and attend six-monthly [professional cleaning visits](/treatments/teeth-cleaning/) where we also check the gum around the implant. No special gadgets are required.
 
 ## The bottom line
 
-An implant is the closest dentistry gets to a permanent tooth replacement, and it's a partnership. We plan and place it right; you keep it clean; it keeps working.
+An implant is the closest dentistry gets to a permanent tooth replacement. We plan and place it carefully, and you keep it clean.
 
-Thinking about replacing a missing tooth? Implantology is our specialty at the clinic in Wanwadi. [Read how dental implant treatment works, step by step](/treatments/dental-implants/), or see [what actually decides implant cost](/blog/dental-implant-cost-in-pune/) before you compare quotes.
+Thinking about replacing a missing tooth? Implantology is our specialty at the clinic in Wanwadi. [Read how dental implant treatment works, step by step](/treatments/dental-implants/), or see [what decides implant cost](/blog/dental-implant-cost-in-pune/) before you compare quotes.

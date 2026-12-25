@@ -2,6 +2,9 @@
 import { Image } from "astro:assets";
 import doctor from "../assets/doctor.jpeg";
 import { clinic } from "../data/clinic";
+
+// The doctor page reuses this section; do not link it to itself there.
+const isProfile = Astro.url.pathname.startsWith("/dr-geetanjali-shinde");
 ---
 
 <section id="about">
@@ -14,14 +17,14 @@ import { clinic } from "../data/clinic";
         <dt>Continuing education</dt>
         <dd>Certified in advanced endodontics (Simplified Endodontics)</dd>
         <dt>Focus</dt>
-        <dd>Implantology, painless endodontics, family &amp; pediatric dentistry</dd>
+        <dd>Implantology, root canal treatment, family &amp; pediatric dentistry</dd>
         <dt>Patients say</dt>
         <dd>{clinic.rating.value}★ on Google Reviews</dd>
       </dl>
     </div>
     <div class="about-copy">
       <p class="eyebrow">Your dentist</p>
-      <h2 class="name">{clinic.doctor.name}</h2>
+      <h2 class="name">{isProfile ? clinic.doctor.name : <a href="/dr-geetanjali-shinde/">{clinic.doctor.name}</a>}</h2>
       <p class="role">{clinic.doctor.role}</p>
       <p>
         {clinic.doctor.name} is a BDS graduate of Nair Hospital Dental College, Mumbai, one of
