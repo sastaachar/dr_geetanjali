@@ -5,40 +5,40 @@ pubDate: 2026-07-26
 treatments: ["emergency-dentist", "root-canal-treatment"]
 ---
 
-Tooth pain has a talent for starting at 11 pm. Until you can reach a dentist, here's what actually helps, what makes things worse, and how to tell an "endure till morning" situation from a "get help now" one.
+Tooth pain often starts late at night. Before you see a dentist, here is what helps, what makes it worse, and how to decide if you need urgent care.
 
-## What actually helps
+## What helps
 
-**A painkiller, taken correctly.** An over-the-counter painkiller like paracetamol or ibuprofen (if you have no condition that rules it out; follow the label, and check with a pharmacist if unsure) is the most effective thing in the house. Take it on schedule rather than waiting for the pain to peak.
+**Take painkillers correctly.** Paracetamol or ibuprofen can help, as long as you have no medical reason to avoid them. Follow the label instructions. Ask a pharmacist if you are unsure. Take it at the times given on the label instead of waiting for the pain to peak, and never take more than the label allows.
 
-**Keep your head elevated.** Lying flat increases blood pressure in the tooth's inflamed nerve, which is why toothaches feel worse at night. Prop yourself up with an extra pillow; it genuinely helps.
+**Keep your head up.** Lying flat raises the pressure in the inflamed tooth. This makes toothaches worse at night. Use an extra pillow to prop yourself up.
 
-**Cold compress on the cheek.** For swelling or injury, a cloth-wrapped ice pack against the cheek in 15-minute intervals numbs the area and slows the swelling.
+**Apply a cold compress.** For swelling or injury, place a cloth-wrapped ice pack on your cheek. Use it for 15-minute intervals. This numbs the area and slows swelling.
 
-**Warm salt-water rinses.** Half a teaspoon of salt in warm water, gently swished, soothes gum-related pain and helps flush food from a cavity.
+**Rinse with warm salt water.** Dissolve half a teaspoon of salt in warm water. Swish gently. This soothes gum pain and clears food from a cavity.
 
-**Clean the area.** Surprisingly often, severe pain is food packed hard into a cavity or between teeth. Gentle brushing and flossing around the sore tooth sometimes brings real relief.
+**Clean the area.** Food trapped in a cavity or between teeth often causes severe pain. Gentle brushing and flossing can bring relief.
 
 ## What makes it worse
 
-- **Aspirin on the gum.** The old remedy of holding an aspirin against the tooth *burns the gum tissue*. It's acid on skin. Painkillers work from the stomach, not by contact.
-- **Heat packs on the face.** Heat feels nice for a moment but expands swelling and spreads infection. Cold, not hot.
-- **Very hot, cold or sweet food.** An inflamed nerve overreacts to everything. Lukewarm and bland until you're seen.
-- **Clove oil overdone.** A drop on the tooth can dull pain briefly and is fine as a stopgap; soaking the area repeatedly irritates the tissue.
+- **Aspirin on the gum.** Holding aspirin against the tooth *burns the gum tissue*. It acts like acid on skin. You must swallow painkillers for them to work.
+- **Heat packs on the face.** Heat may feel good briefly but can increase swelling. Use cold, not hot.
+- **Very hot, cold or sweet food.** An inflamed nerve reacts to all temperatures. Eat lukewarm and bland foods until you are seen.
+- **Too much clove oil.** A single drop on the tooth can dull pain briefly. It is fine as a short-term fix. Repeated application irritates the tissue.
 
 ## What can't wait till morning
 
-Most toothaches can hold with painkillers until the next day's appointment. These cannot:
+Most toothaches can be managed with painkillers until your appointment. These symptoms require immediate attention:
 
-- **Facial swelling that is spreading** towards the eye or down the neck
+- **Facial swelling spreading** toward the eye or down the neck
 - **Fever with the toothache**
-- **Difficulty swallowing or opening your mouth**
-- **A knocked-out permanent tooth.** Keep it in milk and get to a dentist within the hour
+- **Difficulty breathing, swallowing or opening your mouth**
+- **A knocked-out permanent tooth.** Keep it in milk and see a dentist within one hour
 
-These are signs of infection spreading beyond the tooth. Don't wait these out.
+The first three signs suggest the infection is spreading beyond the tooth. **Go to a hospital emergency department straight away**, at any time. Do not wait for a dental clinic to open.
 
-## The part nobody wants to hear
+## If the pain goes away
 
-Pain that vanishes on its own didn't get better. A nerve that dies stops reporting. The infection continues silently until it returns as a swelling. A toothache severe enough to keep you up has earned an examination, pain or no pain the next morning.
+If the pain goes away on its own, the tooth may not be better. A nerve that has died stops hurting, but the infection can carry on and come back as a swelling. A toothache severe enough to keep you awake needs an examination, even if the pain is gone the next morning.
 
-We keep same-day emergency slots at our Wanwadi clinic, seven days a week. If your problem is a broken or knocked-out tooth rather than pain, we have a [separate first-aid guide for the first hour](/blog/chipped-or-broken-tooth/). [See what we handle as dental emergencies](/treatments/emergency-dentist/), or save the number now: 093731 43403.
+We offer same-day emergency slots at our Wanwadi clinic, seven days a week. If you have a broken or knocked-out tooth instead of pain, we have a [separate first-aid guide for the first hour](/blog/chipped-or-broken-tooth/). [See what we handle as dental emergencies](/treatments/emergency-dentist/), or save the number now: 093731 43403.

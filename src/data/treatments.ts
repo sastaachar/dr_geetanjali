@@ -29,13 +29,13 @@ export const treatments: Treatment[] = [
     name: "Root canal treatment",
     title: "Root Canal Treatment in Wanowrie, Pune | Dr. Geetanjali’s Dental Care",
     metaDescription:
-      "Painless single-visit root canal treatment in Wanowrie (Wanwadi), Pune. Modern rotary RCT with local anaesthesia by Dr. Geetanjali Shinde. Open all 7 days. Call 093731 43403.",
-    short: "Painless rotary RCT that saves your natural tooth, usually done in one or two visits.",
+      "Root canal treatment in Wanowrie (Wanwadi), Pune, usually in one or two visits. Rotary RCT under local anaesthesia by Dr. Geetanjali Shinde. Open all 7 days. Call 093731 43403.",
+    short: "Rotary RCT under local anaesthesia that saves your natural tooth, usually done in one or two visits.",
     eyebrow: "Save your natural tooth",
     h1: "Root canal treatment in Wanowrie, Pune",
     intro: [
-      "A root canal removes infection from inside the tooth so you can keep your natural tooth instead of extracting it. At our clinic in Wanwadi, just off Jambhulkar Chowk, we use modern rotary endodontics and effective local anaesthesia, so for almost every patient the procedure is completely painless.",
-      "Most root canals here are finished in one or two visits, with evening and Sunday slots that suit working patients from Wanowrie, Fatima Nagar, Salunkhe Vihar and NIBM Road.",
+      "A root canal removes infection from inside the tooth so you can keep your natural tooth instead of extracting it. At our clinic in Wanwadi, just off Jambhulkar Chowk, we use modern rotary endodontics and effective local anaesthesia, so most patients feel little or no pain during the procedure.",
+      "Most root canals here are finished in one or two visits, with evening and Sunday slots that suit working patients from Wanowrie, Fatima Nagar, Salunke Vihar and NIBM Road.",
     ],
     highlights: [
       {
@@ -43,7 +43,7 @@ export const treatments: Treatment[] = [
         desc: "Lingering toothache, pain on chewing, sensitivity to hot or cold that doesn’t fade, a darkened tooth, or swelling near the gum.",
       },
       {
-        title: "Painless, modern technique",
+        title: "Numbed before we start",
         desc: "Rotary instruments clean and shape the canals quickly and precisely, under local anaesthesia. No drilling marathon, no guesswork.",
       },
       {
@@ -72,7 +72,7 @@ export const treatments: Treatment[] = [
     faqs: [
       {
         q: "Is root canal treatment painful?",
-        a: "No. With modern rotary technique and proper local anaesthesia, root canal treatment feels similar to getting a filling. Mild soreness for a day or two afterwards is normal and settles with simple painkillers.",
+        a: "The tooth is numbed first, so for most patients it feels similar to getting a filling. A badly inflamed tooth can take longer to numb, so tell us if you feel anything. Mild soreness for a day or two afterwards is normal and settles with simple painkillers.",
       },
       {
         q: "How much does a root canal cost in Pune?",
@@ -109,7 +109,7 @@ export const treatments: Treatment[] = [
       },
       {
         title: "Protects your jawbone",
-        desc: "An implant stimulates the bone the way a natural root does, preventing the bone loss that follows a missing tooth.",
+        desc: "An implant stimulates the bone the way a natural root does, which helps limit the bone loss that follows a missing tooth.",
       },
       {
         title: "Neighbouring teeth untouched",
@@ -165,7 +165,7 @@ export const treatments: Treatment[] = [
     h1: "Wisdom tooth removal in Wanowrie, Pune",
     intro: [
       "Wisdom teeth often arrive without enough room, pushing against the neighbouring tooth, trapping food, or repeatedly inflaming the gum. When a wisdom tooth keeps causing trouble, removing it is usually the kindest option for the rest of your mouth.",
-      "At our Wanwadi clinic we remove wisdom teeth under effective local anaesthesia, gently and without rushing. Patients come to us from Wanowrie, Hadapsar, Salunkhe Vihar and Camp, and same-day slots are kept for acute pain.",
+      "At our Wanwadi clinic we remove wisdom teeth under effective local anaesthesia, gently and without rushing. Patients come to us from Wanowrie, Hadapsar, Salunke Vihar and Camp, and same-day slots are kept for acute pain.",
     ],
     highlights: [
       {
@@ -216,7 +216,7 @@ export const treatments: Treatment[] = [
     h1: "Teeth cleaning in Wanowrie, Pune",
     intro: [
       "Professional cleaning (scaling and polishing) removes the hardened tartar and stains that brushing can’t, keeping gums healthy and catching small problems before they become root canals.",
-      "It’s the simplest, cheapest dental treatment there is, and the one that saves you the most money long-term. Our clinic near Jambhulkar Chowk, Wanwadi serves families from Wanowrie, Fatima Nagar, NIBM Road and Salunkhe Vihar, with evening and Sunday appointments.",
+      "It’s the simplest, cheapest dental treatment there is, and the one that saves you the most money long-term. Our clinic near Jambhulkar Chowk, Wanwadi serves families from Wanowrie, Fatima Nagar, NIBM Road and Salunke Vihar, with evening and Sunday appointments.",
     ],
     highlights: [
       {
@@ -229,7 +229,7 @@ export const treatments: Treatment[] = [
       },
       {
         title: "Gum disease caught early",
-        desc: "Bleeding while brushing is the first sign of gingivitis. Caught at a cleaning visit, it reverses completely; ignored, it progresses to bone loss.",
+        desc: "Bleeding while brushing is the first sign of gingivitis. Caught early it can be reversed; ignored, it can progress to bone loss.",
       },
       {
         title: "A full check-up included",
@@ -308,6 +308,57 @@ export const treatments: Treatment[] = [
     related: ["teeth-cleaning", "crowns-and-bridges", "dental-implants"],
   },
   {
+    slug: "braces",
+    name: "Braces & alignment",
+    title: "Braces & Teeth Alignment in Wanowrie, Pune | Dr. Geetanjali’s",
+    metaDescription:
+      "Braces and teeth alignment in Wanowrie (Wanwadi), Pune, for teens and adults with crowded, gapped or crooked teeth. Open all 7 days. Call 093731 43403.",
+    short: "Orthodontic correction for crowded, gapped or crooked teeth, for teens and adults.",
+    eyebrow: "Straighter teeth",
+    h1: "Braces and teeth alignment in Wanowrie, Pune",
+    intro: [
+      "Braces move crowded, gapped or crooked teeth into line with light, steady pressure. Straighter teeth are also easier to brush and floss.",
+      "We assess teens and adults at our clinic in Wanwadi, near Jambhulkar Chowk. Adjustment visits come up every few weeks, so the evening and Sunday timings help if you are coming from work or college.",
+    ],
+    highlights: [
+      {
+        title: "What braces can correct",
+        desc: "Crowding, gaps, rotated teeth, and many bite problems such as a deep bite or crossbite. Severe jaw problems may also need a surgical opinion.",
+      },
+      {
+        title: "Not only for teenagers",
+        desc: "Healthy teeth can be moved at any age. Adults may need gum problems treated first, and treatment can take a little longer.",
+      },
+      {
+        title: "Metal, ceramic or aligners",
+        desc: "Metal braces usually cost the least, ceramic ones show less, and clear aligners come out for meals. Not every type suits every case, so ask us which ones fit yours.",
+      },
+      {
+        title: "Retainers afterwards",
+        desc: "Teeth tend to drift back once braces come off. Wearing a retainer is what keeps the result.",
+      },
+    ],
+    faqs: [
+      {
+        q: "How long does braces treatment take?",
+        a: "Many cases take one to two years. Small corrections can be quicker and complex bites can take longer. You get an estimate after the examination and X-rays.",
+      },
+      {
+        q: "Do braces hurt?",
+        a: "Expect soreness for a few days after they are fitted and after each adjustment. Soft food and an ordinary painkiller, taken as per its label, are usually enough.",
+      },
+      {
+        q: "How much do braces cost in Pune?",
+        a: "It depends on the type of braces and how much correction is needed. We examine your teeth first and explain the cost before anything starts.",
+      },
+      {
+        q: "When should a child be checked for braces?",
+        a: "Around age seven is a good time for a first look, because some jaw and bite problems are easier to guide early. Most children do not need braces at that age.",
+      },
+    ],
+    related: ["smile-designing", "teeth-cleaning", "pediatric-dentistry"],
+  },
+  {
     slug: "pediatric-dentistry",
     name: "Kids’ dentistry",
     title: "Pediatric Dentist in Wanowrie, Pune | Kids’ Dentistry | Dr. Geetanjali’s",
@@ -318,7 +369,7 @@ export const treatments: Treatment[] = [
     h1: "Kids’ dentistry in Wanowrie, Pune",
     intro: [
       "A child’s first dental visits decide how they feel about dentists for the rest of their life. We keep appointments unhurried, explain everything in kid-language, and never force a frightened child through treatment.",
-      "Families from Wanowrie, Wanwadi, Salunkhe Vihar and Hadapsar bring their children to us for first check-ups, cavity care and preventive treatments, with evening and Sunday timings that work around school.",
+      "Families from Wanowrie, Wanwadi, Salunke Vihar and Hadapsar bring their children to us for first check-ups, cavity care and preventive treatments, with evening and Sunday timings that work around school.",
     ],
     highlights: [
       {
@@ -420,7 +471,7 @@ export const treatments: Treatment[] = [
     h1: "Dentures in Wanowrie, Pune",
     intro: [
       "Well-made dentures restore what missing teeth take away: comfortable chewing, clear speech, and the facial support that keeps you looking like yourself. Badly made ones sit in a drawer, which is why fit and follow-up matter more than anything.",
-      "At our Wanwadi clinic we take the time to get the fit right, with adjustment visits included until the denture feels like part of you. We serve patients from Wanowrie, Salunkhe Vihar, Hadapsar and across Pune, with implant-supported options for those who want maximum stability.",
+      "At our Wanwadi clinic we take the time to get the fit right, with adjustment visits included until the denture feels like part of you. We serve patients from Wanowrie, Salunke Vihar, Hadapsar and across Pune, with implant-supported options for those who want maximum stability.",
     ],
     highlights: [
       {
@@ -470,17 +521,17 @@ export const treatments: Treatment[] = [
     eyebrow: "Same-day care",
     h1: "Emergency dentist in Wanowrie, Pune",
     intro: [
-      "Severe toothache at night, a swollen face, a tooth broken in a fall: dental emergencies don’t wait for a convenient time. We keep same-day slots for emergencies, and we’re open all seven days, until 9 pm on weekdays.",
-      "The clinic is at Jambhulkar Chowk, Wanwadi, minutes from Wanowrie, Fatima Nagar, Salunkhe Vihar, NIBM Road and Camp. Call or WhatsApp 093731 43403 and tell us what’s happened; we’ll tell you exactly what to do until you reach us.",
+      "A severe toothache, a swollen face, a tooth broken in a fall: these can’t wait for a convenient time. We keep same-day slots for emergencies and are open all seven days, until 9 pm Monday to Saturday and 5 pm on Sunday.",
+      "The clinic is at Jambhulkar Chowk, Wanwadi, minutes from Wanowrie, Fatima Nagar, Salunke Vihar, NIBM Road and Camp. Call or WhatsApp 093731 43403 and tell us what’s happened; we’ll tell you exactly what to do until you reach us.",
     ],
     highlights: [
       {
         title: "Severe toothache",
-        desc: "Relentless throbbing pain usually means the nerve is inflamed or infected. We relieve the pain the same day, then treat the cause.",
+        desc: "Relentless throbbing pain usually means the nerve is inflamed or infected. We aim to relieve the pain the same day, then treat the cause.",
       },
       {
         title: "Swelling or abscess",
-        desc: "Facial swelling with a bad tooth is an infection that needs prompt attention. Don’t wait for it to “settle”, it rarely does.",
+        desc: "Facial swelling with a bad tooth is an infection that needs prompt attention. If it is spreading to the eye or neck, or you have fever or trouble swallowing or breathing, go straight to a hospital emergency department.",
       },
       {
         title: "Broken or chipped tooth",
@@ -488,7 +539,7 @@ export const treatments: Treatment[] = [
       },
       {
         title: "Knocked-out tooth",
-        desc: "Minutes matter. Hold the tooth by the crown (not the root), keep it in milk or inside the cheek, and get here immediately. Reimplantation works best within an hour.",
+        desc: "Minutes matter. Hold the tooth by the crown (not the root), keep it in milk, and get here immediately. Reimplantation works best within an hour.",
       },
     ],
     faqs: [
@@ -498,11 +549,11 @@ export const treatments: Treatment[] = [
       },
       {
         q: "What should I do for severe tooth pain at night?",
-        a: "Take an over-the-counter painkiller as per its label, keep your head elevated, avoid very hot or cold food, and never place aspirin against the gum, as it burns the tissue. Message us on WhatsApp; we’ll see you at the earliest slot.",
+        a: "Take an over-the-counter painkiller as per its label, keep your head elevated, avoid very hot or cold food, and never place aspirin against the gum, as it burns the tissue. Message us on WhatsApp for the earliest slot. If you have spreading swelling, fever, or trouble swallowing or breathing, go to a hospital emergency department instead of waiting.",
       },
       {
         q: "A tooth got knocked out. Can it be saved?",
-        a: "Often yes, if you act fast. Hold it by the white crown, rinse gently without scrubbing, keep it in milk or tucked in your cheek, and reach us as quickly as possible. The first hour gives the best chance.",
+        a: "Often yes, if you act fast. Hold it by the white crown, rinse gently without scrubbing, keep it in milk, and reach us as quickly as possible. This is for permanent teeth only: a knocked-out milk tooth should not be put back. The first hour gives the best chance.",
       },
       {
         q: "Is the clinic open on Sundays?",

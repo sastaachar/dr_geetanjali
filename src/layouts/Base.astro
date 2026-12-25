@@ -14,8 +14,8 @@ interface Props {
 }
 
 const {
-  title = "Best Dental Clinic & Dentist in Wanowrie (Wanwadi), Pune | Dr. Geetanjali’s Dental Care",
-  description = `Dr. Geetanjali’s Dental Care is a top-rated dentist and dental clinic in Wanowrie (Wanwadi), Pune. Dental implants, painless root canal, teeth whitening, kids’ dentistry. Rated ${clinic.rating.value}★ (${clinic.rating.count} Google reviews). Open all 7 days. Call ${clinic.phoneDisplay}.`,
+  title = "Dentist in Wanowrie (Wanwadi), Pune | Dr. Geetanjali’s Dental Care",
+  description = `Dr. Geetanjali’s Dental Care is a dental clinic in Wanowrie (Wanwadi), Pune, for implants, root canals, cleaning and kids’ dentistry. Open all 7 days. Call ${clinic.phoneDisplay}.`,
   schemas = [],
   noindex = false,
 } = Astro.props;
@@ -69,20 +69,26 @@ const dentistSchema = {
       closes: "17:00",
     },
   ],
-  aggregateRating: {
-    "@type": "AggregateRating",
-    ratingValue: String(clinic.rating.value),
-    reviewCount: String(clinic.rating.count),
-  },
+  // No aggregateRating: Google does not allow a business to mark up its own
+  // ratings on its own site. The stars belong on the Google Business Profile.
   sameAs: clinic.profiles,
   areaServed: ["Wanwadi", "Wanawadi", "Wanowrie", "Wanowarie", "Salunke Vihar", "Fatima Nagar", "NIBM Road", "Pune Camp", "Pune"],
   medicalSpecialty: "Dentistry",
-  founder: {
-    "@type": "Person",
-    name: clinic.doctor.name,
-    jobTitle: clinic.doctor.role,
-    alumniOf: "Nair Hospital Dental College, Mumbai",
-  },
+  founder: { "@id": siteRoot + "#dr-geetanjali-shinde" },
+};
+
+// One entity for the doctor, referenced by the clinic and by every article.
+const doctorSchema = {
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "@id": siteRoot + "#dr-geetanjali-shinde",
+  name: clinic.doctor.name,
+  url: siteRoot + "dr-geetanjali-shinde/",
+  image: new URL(doctorImage.src, Astro.site).href,
+  jobTitle: clinic.doctor.role,
+  alumniOf: { "@type": "CollegeOrUniversity", name: "Nair Hospital Dental College, Mumbai" },
+  worksFor: { "@id": siteRoot + "#clinic" },
+  sameAs: clinic.doctor.profiles,
 };
 ---
 
@@ -136,6 +142,7 @@ const dentistSchema = {
     <meta name="twitter:image:alt" content={ogImageAlt} />
 
     <script type="application/ld+json" set:html={JSON.stringify(dentistSchema)} />
+    <script type="application/ld+json" set:html={JSON.stringify(doctorSchema)} />
     {schemas.map((schema) => (
       <script type="application/ld+json" set:html={JSON.stringify(schema)} />
     ))}

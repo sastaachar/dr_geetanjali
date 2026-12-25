@@ -1,0 +1,81 @@
+---
+import { getCollection } from "astro:content";
+import Base from "../layouts/Base.astro";
+import Header from "../components/Header.astro";
+import About from "../components/About.astro";
+import Visit from "../components/Visit.astro";
+import Footer from "../components/Footer.astro";
+import { clinic } from "../data/clinic";
+
+const posts = (await getCollection("blog")).sort(
+  (a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf()
+);
+
+const title = "Dr. Geetanjali Shinde, Dentist & Implantologist in Wanowrie, Pune";
+const description = `${clinic.doctor.name} is a dental surgeon (BDS, Nair Hospital Dental College, Mumbai) practising in Wanowrie (Wanwadi), Pune, with a focus on dental implants.`;
+
+const siteRoot = new URL("/", Astro.site).href;
+const pageUrl = new URL(Astro.url.pathname, Astro.site).href;
+
+const profileSchema = {
+  "@context": "https://schema.org",
+  "@type": "ProfilePage",
+  url: pageUrl,
+  mainEntity: { "@id": siteRoot + "#dr-geetanjali-shinde" },
+};
+
+const breadcrumbSchema = {
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  itemListElement: [
+    { "@type": "ListItem", position: 1, name: "Home", item: siteRoot },
+    { "@type": "ListItem", position: 2, name: clinic.doctor.name, item: pageUrl },
+  ],
+};
+---
+
+<Base title={title} description={description} schemas={[profileSchema, breadcrumbSchema]}>
+  <Header />
+  <main id="top">
+    <section class="treatment-hero">
+      <div class="wrap">
+        <nav class="breadcrumbs" aria-label="Breadcrumb">
+          <a href="/">Home</a>
+          <span aria-hidden="true">/</span>
+          <span aria-current="page">{clinic.doctor.name}</span>
+        </nav>
+        <p class="eyebrow">Your dentist</p>
+        <h1>{clinic.doctor.name}, dentist in Wanowrie, Pune</h1>
+        <p class="lede">
+          {clinic.doctor.role} at {clinic.name}, Jambhulkar Chowk, Wanwadi.
+        </p>
+        <div class="cta-row">
+          <button class="call-btn" data-book>Book an appointment</button>
+          <a class="cta-secondary" href={`tel:${clinic.phoneE164}`}>Call {clinic.phoneDisplay}</a>
+        </div>
+      </div>
+    </section>
+
+    <About />
+
+    <section class="related-posts">
+      <div class="wrap">
+        <div class="section-head">
+          <h2>Patient guides</h2>
+        </div>
+        <div class="post-list">
+          {posts.slice(0, 6).map((p) => (
+            <a class="post-card" href={`/blog/${p.id}/`}>
+              <h3>{p.data.title}</h3>
+              <p>{p.data.description}</p>
+              <span class="more">Read article →</span>
+            </a>
+          ))}
+        </div>
+      </div>
+    </section>
+
+    <Visit />
+  </main>
+  <Footer />
+</Base>
